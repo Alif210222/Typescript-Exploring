@@ -1,0 +1,12 @@
+var players;
+players = [];
+var player1;
+player1 = { playerName: "alif", playerId: 5463 };
+players.push(player1);
+var player2;
+player2 = { playerName: "rony", playerId: 1111 };
+players.push(player2);
+var player3;
+player3 = { playerName: "Sarker", playerId: 2222 };
+players.push(player2);
+console.log(players);
